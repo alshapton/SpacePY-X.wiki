@@ -17,7 +17,8 @@ The API has a rate limit of 50 req/sec per IP address, if exceeded, a response o
 * [Basic Usage](https://github.com/alshapton/SpaceX-Python/wiki/Basic-Usage)
 
 ## Endpoints
-* [Launches](https://github.com/alshapton/SpacePY-X/wiki/Launches)
-* [Rockets](https://github.com/alshapton/SpacePY-X/wiki/Rockets)
-* [Company Information](https://github.com/alshapton/SpacePY-X/wiki/Company)
-* [Capsules](https://github.com/alshapton/SpacePY-X/wiki/Capsules)
+* [Capsule Data](https://github.com/alshapton/SpacePY-X/wiki/Capsules)
+* [Core Data](https://github.com/alshapton/SpacePY-X/wiki/Cores)
+* [Information](https://github.com/alshapton/SpacePY-X/wiki/Information)
+* [Launch Data](https://github.com/alshapton/SpacePY-X/wiki/Launches)
+* [Rocket Data](https://github.com/alshapton/SpacePY-X/wiki/Rockets)
