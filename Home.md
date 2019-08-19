@@ -1,12 +1,5 @@
-<img src="https://github.com/alshapton/SpacePY-X/blob/master/pyrocket.png">
-
-# Home
-## Introduction
-This API Wrapper aims to provide a simple and easy way to use the [SpaceX-API](https://github.com/r-spacex/SpaceX-API) in Python projects.
-
-This wiki is created to provide the documentation about the functions available in the [SpaceX-API](https://github.com/alshapton/SpaceX-Python).
-
-For documentation specific to the API, please see the [relevant wiki](https://github.com/r-spacex/SpaceX-API/wiki) on their [Github Page](https://github.com/r-spacex/SpaceX-API/).
+| <img src="https://github.com/alshapton/SpacePY-X/blob/master/pyrocket.png" width="200"/> | <h1><b>Introduction to SpacePY-X<b></h1>  <br>This API Wrapper aims to provide a simple and<br>easy way to use the [SpaceX-API](https://github.com/r-spacex/SpaceX-API) in Python projects.<br><br>This wiki is created to provide the documentation<br>about the functions available in SpacePY-X. <br><br>For documentation specific to the SpaceX-API, please <br>see the [documentation](https://github.com/r-spacex/SpaceX-API/wiki) on [the SpaceX-API Github Page](https://github.com/r-spacex/SpaceX-API/) |
+|:----------------------------------------------------------------------------------------:|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 
 ## Authentication
 No authentication is currently required by [r-SpaceX](https://github.com/r-spacex) to use this public API and thus is not required in this wrapper.
