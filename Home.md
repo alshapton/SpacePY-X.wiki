@@ -15,5 +15,6 @@ The API has a rate limit of 50 req/sec per IP address, if exceeded, a response o
 * [Core Data](https://github.com/alshapton/SpacePY-X/wiki/Cores)
 * [Dragon Data](https://github.com/alshapton/SpacePY-X/wiki/Dragons)
 * [Information](https://github.com/alshapton/SpacePY-X/wiki/Information)
+* [Landing Pads](https://github.com/alshapton/SpacePY-X/wiki/Landing-Pads)
 * [Launch Data](https://github.com/alshapton/SpacePY-X/wiki/Launches)
 * [Rocket Data](https://github.com/alshapton/SpacePY-X/wiki/Rockets)
