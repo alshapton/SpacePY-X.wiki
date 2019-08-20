@@ -10,4 +10,5 @@
 * [Dragon Data](https://github.com/alshapton/SpacePY-X/wiki/Dragons)
 * [Information](https://github.com/alshapton/SpacePY-X/wiki/Information)
 * [Launch Data](https://github.com/alshapton/SpacePY-X/wiki/Launches)
+* [Landing Pad Data](https://github.com/alshapton/SpacePY-X/wiki/Landing-Pads)
 * [Rocket Data](https://github.com/alshapton/SpacePY-X/wiki/Rockets)
