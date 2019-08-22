@@ -6,6 +6,6 @@ print(launch_pads)
 
 Get a specific Launch Pad information:
 ```python
-one = spacexpython.landingpads.one('ksc_lc_39a')
+one = spacexpython.launchpads.one('ksc_lc_39a')
 print(one)
 ```
